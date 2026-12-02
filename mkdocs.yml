@@ -1,0 +1,77 @@
+site_name: Code-Bunnie's MkDocs Material Site
+site_url: https://sitename.example
+#site_dir: public
+
+theme: 
+    name: material
+    font:
+      text: Atkinson Hyperlegible
+    features:
+      - navigation.footer
+      - content.tabs.link
+      - content.code.copy
+    palette: 
+
+    # Palette toggle for light mode
+    - scheme: default
+      primary: black
+      accent: yellow
+      toggle:
+        icon: material/brightness-3
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: grey
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+
+    icon:
+      repo: material/home-circle 
+      #admonition:
+      #<type>: <icon>
+      annotation: octicons/info-16
+      logo: fontawesome/solid/cat 
+    #favicon: images/purpleiheart.png
+    
+extra:
+  social:
+#    - icon: material/book-education
+      #link: https://www.uwyo.edu/libraries/contact/index.html
+#    - icon: fontawesome/solid/home
+      #link: https://pages.arcc.uwyo.edu/digital-tool-tutorials/main/
+     - icon: fontawesome/brands/linkedin
+       link: https://www.linkedin.com/in/ep-librarian
+      
+  #generator: false
+  
+#copyright: CC-BY, UW Libraries
+
+
+# extra_javascript:
+#   - javascripts/mathjax.js
+#   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+#   - javascripts/mermaid.mjs
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.snippets
+  - pymdownx.inlinehilite
+  - pymdownx.superfences #:
+  #     custom_fences:
+  #       - name: mermaid
+  #         class: mermaid
+  #         format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.arithmatex:
+      generic: true
