@@ -34,7 +34,7 @@ theme:
       #<type>: <icon>
       annotation: octicons/info-16
       logo: fontawesome/solid/cat 
-    #favicon: images/purpleiheart.png
+    #favicon: material/cat
     
 extra:
   social:
